@@ -21,4 +21,14 @@
     <color name="enap_text_on_dark">#F9FAFB</color>
     <color name="enap_divider">#E5E7EB</color>
     <color name="enap_overlay">#1A1A56DB</color>
+
+    <!-- WhatsApp-style chat -->
+    <color name="chat_toolbar">#075E54</color>
+    <color name="chat_toolbar_dark">#054C44</color>
+    <color name="chat_background">#ECE5DD</color>
+    <color name="chat_bubble_sent">#DCF8C6</color>
+    <color name="chat_bubble_received">#FFFFFF</color>
+    <color name="chat_send_button">#128C7E</color>
+    <color name="chat_time">#667781</color>
+    <color name="chat_online">#B2DFDB</color>
 </resources>

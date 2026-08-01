@@ -32,8 +32,11 @@
     <string name="light_number">Light %1$d</string>
     <string name="smart_tv">Smart TV</string>
     <string name="tv_remote_control">TV Remote Control</string>
+    <string name="tv_remote_open">Remote Control</string>
+    <string name="tv_remote_tap_hint">Tap to open</string>
     <string name="room_access">Room Access</string>
     <string name="room_access_desc">Digital room key</string>
+    <string name="room_key">Room Key</string>
     <string name="decrease">Decrease</string>
     <string name="increase">Increase</string>
 
@@ -50,13 +53,21 @@
     <string name="report_issue">Report Issue</string>
     <string name="report_issue_desc">Submit a complaint</string>
     <string name="chat_welcome_hotel">Hello! Front desk here. How can we help you today?</string>
-    <string name="type_message">Type your message…</string>
-    <string name="send_message">Send Message</string>
+    <string name="chat_contact_name">Front Desk</string>
+    <string name="chat_online">online</string>
+    <string name="chat_typing">typing…</string>
+    <string name="chat_auto_reply">Thank you! We\'ll get back to you shortly.</string>
+    <string name="type_message">Type a message</string>
+    <string name="send_message">Send message</string>
     <string name="chat_empty_message">Please enter a message</string>
     <string name="chat_sent">Message sent to front desk</string>
     <string name="report_category">Category</string>
+    <string name="report_category_other">Other</string>
+    <string name="report_other_category">Specify issue type</string>
     <string name="report_details">Describe the issue</string>
     <string name="submit_report">Submit Report</string>
+    <string name="report_select_category">Please select a category</string>
+    <string name="report_empty_other_category">Please specify your issue type</string>
     <string name="report_empty_details">Please describe the issue</string>
     <string name="report_submitted">Report submitted. We will follow up shortly.</string>
     <string name="service_rent_vehicle">Rent Vehicle</string>

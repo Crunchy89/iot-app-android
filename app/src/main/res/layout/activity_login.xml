@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/bg_login_gradient"
-    android:clipToPadding="true"
+    android:clipToPadding="false"
     android:fillViewport="true"
     tools:context=".LoginActivity">
 
@@ -14,7 +14,8 @@
         android:id="@+id/contentRoot"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:paddingBottom="32dp">
+        android:clipToPadding="false"
+        android:paddingBottom="@dimen/screen_bottom_margin">
 
         <!-- Top branding -->
         <ImageView

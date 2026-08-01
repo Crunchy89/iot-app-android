@@ -41,4 +41,14 @@ object WindowInsetsHelper {
         }
         ViewCompat.requestApplyInsets(root)
     }
+
+    fun applyChatInsets(root: View, toolbar: View, inputBar: View) {
+        ViewCompat.setOnApplyWindowInsetsListener(root) { _, insets ->
+            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+            toolbar.updatePadding(top = systemBars.top)
+            inputBar.updatePadding(bottom = systemBars.bottom)
+            insets
+        }
+        ViewCompat.requestApplyInsets(root)
+    }
 }

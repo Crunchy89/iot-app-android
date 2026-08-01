@@ -113,11 +113,6 @@ class TvRemoteActivity : AppCompatActivity() {
             }
         }
 
-        findViewById<MaterialButton>(R.id.btnNumBack).setOnClickListener {
-            if (!isPowerOn) return@setOnClickListener
-            showFeedback(getString(R.string.back_btn))
-        }
-
         tvVolume.text = volume.toString()
         tvChannel.text = channel.toString()
     }
