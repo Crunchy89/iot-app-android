@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="report_categories">
+        <item>Room issue</item>
+        <item>Housekeeping</item>
+        <item>Maintenance</item>
+        <item>Noise complaint</item>
+        <item>Other</item>
+    </string-array>
+</resources>

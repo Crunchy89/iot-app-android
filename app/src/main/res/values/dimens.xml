@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="iot_screen_padding">20dp</dimen>
+    <dimen name="iot_header_top_inset">24dp</dimen>
+    <dimen name="iot_section_spacing">24dp</dimen>
+    <dimen name="iot_card_radius">12dp</dimen>
+    <dimen name="iot_card_padding">16dp</dimen>
+    <dimen name="iot_control_button_size">36dp</dimen>
+    <dimen name="iot_light_card_size">72dp</dimen>
+    <dimen name="qr_code_size">512dp</dimen>
+    <dimen name="divider_height">1dp</dimen>
+    <dimen name="service_divider_margin">74dp</dimen>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:background="@drawable/bg_iot_card"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/tvControlLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/enap_text_secondary"
+        android:textSize="12sp"
+        tools:text="Temperature" />
+
+    <TextView
+        android:id="@+id/tvControlValue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="10dp"
+        android:textColor="@color/enap_blue"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        tools:text="19°C" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/btnDecrease"
+            android:layout_width="@dimen/iot_control_button_size"
+            android:layout_height="@dimen/iot_control_button_size"
+            android:background="@drawable/bg_control_button"
+            android:contentDescription="@string/decrease"
+            android:padding="8dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_minus" />
+
+        <ImageButton
+            android:id="@+id/btnIncrease"
+            android:layout_width="@dimen/iot_control_button_size"
+            android:layout_height="@dimen/iot_control_button_size"
+            android:layout_marginStart="10dp"
+            android:background="@drawable/bg_control_button"
+            android:contentDescription="@string/increase"
+            android:padding="8dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_plus" />
+
+    </LinearLayout>
+
+</LinearLayout>

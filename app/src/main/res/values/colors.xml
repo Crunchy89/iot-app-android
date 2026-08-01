@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- eNap brand palette -->
+    <color name="enap_blue">#1A56DB</color>
+    <color name="enap_blue_dark">#1E429F</color>
+    <color name="enap_blue_deep">#0F2A6B</color>
+    <color name="enap_blue_light">#E1EFFE</color>
+    <color name="enap_yellow">#FACA15</color>
+    <color name="enap_yellow_dark">#C27803</color>
+    <color name="enap_yellow_light">#FDF6B2</color>
+    <color name="enap_gold">#D97706</color>
+    <color name="enap_gray_bg">#F3F4F6</color>
+    <color name="enap_gray_card">#E5E7EB</color>
+    <color name="enap_surface">#FAFBFC</color>
+    <color name="enap_text_primary">#111928</color>
+    <color name="enap_text_secondary">#6B7280</color>
+    <color name="enap_text_muted">#9CA3AF</color>
+    <color name="enap_text_on_dark">#F9FAFB</color>
+    <color name="enap_divider">#E5E7EB</color>
+    <color name="enap_overlay">#1A1A56DB</color>
+</resources>

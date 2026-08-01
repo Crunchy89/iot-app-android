@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Inet" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/enap_blue</item>
+        <item name="colorPrimaryDark">@color/enap_blue_dark</item>
+        <item name="colorSecondary">@color/enap_yellow</item>
+        <item name="android:statusBarColor">@color/enap_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/white</item>
+    </style>
+
+    <style name="Theme.Inet" parent="Base.Theme.Inet" />
+
+    <style name="Theme.Inet.Splash" parent="Theme.Inet">
+        <item name="android:windowBackground">@drawable/bg_splash_gradient</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/enap_blue_deep</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+
+    <style name="Theme.Inet.Login" parent="Theme.Inet">
+        <item name="android:windowBackground">@drawable/bg_login_gradient</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/enap_blue_deep</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+</resources>

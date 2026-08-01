@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Blue ribbon -->
+    <path
+        android:fillColor="@color/enap_blue"
+        android:pathData="M30,20 L90,20 L75,100 L45,100 Z" />
+
+    <!-- Yellow ribbon overlay -->
+    <path
+        android:fillColor="@color/enap_yellow"
+        android:pathData="M45,20 L75,20 L60,100 L50,100 Z" />
+
+    <!-- N shape highlight -->
+    <path
+        android:fillColor="@color/white"
+        android:fillAlpha="0.25"
+        android:pathData="M52,35 L58,35 L58,75 L52,75 Z" />
+    <path
+        android:fillColor="@color/white"
+        android:fillAlpha="0.25"
+        android:pathData="M52,35 L68,75 L62,75 L52,55 Z" />
+    <path
+        android:fillColor="@color/white"
+        android:fillAlpha="0.25"
+        android:pathData="M62,35 L68,35 L68,75 L62,75 Z" />
+
+</vector>

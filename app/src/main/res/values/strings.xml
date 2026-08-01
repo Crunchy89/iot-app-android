@@ -1,0 +1,119 @@
+<resources>
+    <string name="app_name">demo</string>
+
+    <!-- Splash & Login -->
+    <string name="splash_tagline">Discover the best hotel experience</string>
+    <string name="copyright">© 2024 ENAP All Rights Reserved</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_subtitle">Sign in to access your room controls</string>
+    <string name="room_number">Room Number</string>
+    <string name="booking_code">Booking Code</string>
+    <string name="sign_in">Sign In</string>
+    <string name="login_help">Need help? Contact front desk</string>
+    <string name="demo_credentials">Demo — Room: %1$s · Code: %2$s</string>
+    <string name="use_demo_credentials">Use demo credentials</string>
+    <string name="demo_room_number">407</string>
+    <string name="demo_booking_code">ENAP407</string>
+    <string name="error_room_required">Room number is required</string>
+    <string name="error_booking_required">Booking code is required</string>
+    <string name="login_success">Welcome to eNap!</string>
+    <string name="greeting">Your stay</string>
+
+    <!-- IoT Control -->
+    <string name="room_label">Room %1$s</string>
+    <string name="time_countdown">Time Countdown</string>
+    <string name="air_conditioner">Air Conditioner</string>
+    <string name="switch_on_off">Switch ON/OFF</string>
+    <string name="temperature">Temperature</string>
+    <string name="speed">Speed</string>
+    <string name="temperature_value">%1$d°C</string>
+    <string name="all_light">All light</string>
+    <string name="all_lights_switch">All lights, toggle</string>
+    <string name="light_number">Light %1$d</string>
+    <string name="smart_tv">Smart TV</string>
+    <string name="tv_remote_control">TV Remote Control</string>
+    <string name="room_access">Room Access</string>
+    <string name="room_access_desc">Digital room key</string>
+    <string name="decrease">Decrease</string>
+    <string name="increase">Increase</string>
+
+    <!-- Hotel Services -->
+    <string name="hotel_services">Hotel Services</string>
+    <string name="hotel_services_subtitle">Order hospitality features from your room</string>
+    <string name="hotel_services_page_subtitle">Browse services with prices and order directly</string>
+    <string name="hotel_services_menu_desc">Rent vehicle, room service, spa &amp; more</string>
+    <string name="view_services">View all services</string>
+    <string name="available_services">Available Services</string>
+    <string name="order_now">Order Now</string>
+    <string name="live_chat">Live Chat</string>
+    <string name="live_chat_desc">Talk to front desk</string>
+    <string name="report_issue">Report Issue</string>
+    <string name="report_issue_desc">Submit a complaint</string>
+    <string name="chat_welcome_hotel">Hello! Front desk here. How can we help you today?</string>
+    <string name="type_message">Type your message…</string>
+    <string name="send_message">Send Message</string>
+    <string name="chat_empty_message">Please enter a message</string>
+    <string name="chat_sent">Message sent to front desk</string>
+    <string name="report_category">Category</string>
+    <string name="report_details">Describe the issue</string>
+    <string name="submit_report">Submit Report</string>
+    <string name="report_empty_details">Please describe the issue</string>
+    <string name="report_submitted">Report submitted. We will follow up shortly.</string>
+    <string name="service_rent_vehicle">Rent Vehicle</string>
+    <string name="service_rent_vehicle_desc">Book a car or airport transfer</string>
+    <string name="service_room_service">Room Service</string>
+    <string name="service_room_service_desc">Order food, drinks &amp; amenities</string>
+    <string name="service_spa">Spa &amp; Wellness</string>
+    <string name="service_spa_desc">Book massage &amp; treatments</string>
+    <string name="service_laundry">Laundry</string>
+    <string name="service_laundry_desc">Pick-up and delivery service</string>
+    <string name="service_concierge">Concierge</string>
+    <string name="service_concierge_desc">Personal assistance &amp; bookings</string>
+    <string name="service_restaurant">Restaurant</string>
+    <string name="service_restaurant_desc">Reserve a table or order dine-in</string>
+    <string name="price_rent_vehicle">From $25 / hour</string>
+    <string name="price_room_service">From $8</string>
+    <string name="price_spa">From $45</string>
+    <string name="price_laundry">From $12</string>
+    <string name="price_concierge">Complimentary</string>
+    <string name="price_restaurant">From $15</string>
+    <string name="service_order_placed">%1$s request sent to hotel staff</string>
+
+    <!-- Room Access -->
+    <string name="key_room">KEY ROOM</string>
+    <string name="qr_auto_refresh">QR Code will generate new code automatically every 10 minutes</string>
+    <string name="share">Share</string>
+    <string name="qr_code">Room access QR code</string>
+    <string name="room_type">Room type</string>
+    <string name="bed_type">Bed type</string>
+    <string name="room">Room</string>
+    <string name="floor">Floor</string>
+    <string name="in_room_control">In Room Control</string>
+    <string name="share_room_key_message">eNap Room %1$s access key:\n%2$s</string>
+    <string name="back">Back</string>
+
+    <!-- TV Remote -->
+    <string name="tv_remote_title">TV REMOTE</string>
+    <string name="tv_remote_connected">Connected to Smart TV</string>
+    <string name="tv_remote_off">Smart TV is off</string>
+    <string name="power">Power</string>
+    <string name="volume">Volume</string>
+    <string name="channel">Channel</string>
+    <string name="volume_up">Volume up</string>
+    <string name="volume_down">Volume down</string>
+    <string name="channel_up">Channel up</string>
+    <string name="channel_down">Channel down</string>
+    <string name="volume_value">Volume: %1$d</string>
+    <string name="channel_value">Channel: %1$d</string>
+    <string name="dpad_up">Up</string>
+    <string name="dpad_down">Down</string>
+    <string name="dpad_left">Left</string>
+    <string name="dpad_right">Right</string>
+    <string name="ok">OK</string>
+    <string name="home">Home</string>
+    <string name="back_btn">Back</string>
+    <string name="menu">Menu</string>
+    <string name="tv_power_on">TV turned on</string>
+    <string name="tv_power_off">TV turned off</string>
+    <string name="number_pressed">Number %1$s</string>
+</resources>

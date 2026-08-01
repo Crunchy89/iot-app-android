@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/enap_surface"
+    android:clipToPadding="true"
+    android:fillViewport="true"
+    tools:context=".TvRemoteActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/contentRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="32dp">
+
+        <!-- Header -->
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/back"
+            android:padding="8dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_back"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/tv_remote_title"
+            android:textColor="@color/enap_text_primary"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/btnBack"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/btnBack" />
+
+        <TextView
+            android:id="@+id/tvRemoteStatus"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="@string/tv_remote_connected"
+            android:textColor="@color/enap_text_secondary"
+            android:textSize="13sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/btnBack" />
+
+        <!-- Power -->
+        <ImageButton
+            android:id="@+id/btnPower"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_remote_button"
+            android:contentDescription="@string/power"
+            android:padding="16dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_power"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvRemoteStatus"
+            app:tint="@color/enap_blue" />
+
+        <!-- Volume & Channel -->
+        <LinearLayout
+            android:id="@+id/layoutVolumeChannel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:baselineAligned="false"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/btnPower">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_iot_card"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/volume"
+                    android:textColor="@color/enap_text_secondary"
+                    android:textSize="12sp" />
+
+                <ImageButton
+                    android:id="@+id/btnVolumeUp"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_remote_button"
+                    android:contentDescription="@string/volume_up"
+                    android:src="@drawable/ic_plus"
+                    app:tint="@color/enap_blue" />
+
+                <TextView
+                    android:id="@+id/tvVolume"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="8dp"
+                    android:textColor="@color/enap_text_primary"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    tools:text="15" />
+
+                <ImageButton
+                    android:id="@+id/btnVolumeDown"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_remote_button"
+                    android:contentDescription="@string/volume_down"
+                    android:src="@drawable/ic_minus"
+                    app:tint="@color/enap_blue" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_iot_card"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/channel"
+                    android:textColor="@color/enap_text_secondary"
+                    android:textSize="12sp" />
+
+                <ImageButton
+                    android:id="@+id/btnChannelUp"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_remote_button"
+                    android:contentDescription="@string/channel_up"
+                    android:src="@drawable/ic_plus"
+                    app:tint="@color/enap_blue" />
+
+                <TextView
+                    android:id="@+id/tvChannel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="8dp"
+                    android:textColor="@color/enap_text_primary"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    tools:text="5" />
+
+                <ImageButton
+                    android:id="@+id/btnChannelDown"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_remote_button"
+                    android:contentDescription="@string/channel_down"
+                    android:src="@drawable/ic_minus"
+                    app:tint="@color/enap_blue" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- D-Pad -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/layoutDpad"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_iot_card"
+            android:padding="20dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/layoutVolumeChannel"
+            app:layout_constraintWidth_percent="0.85">
+
+            <ImageButton
+                android:id="@+id/btnDpadUp"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_remote_button"
+                android:contentDescription="@string/dpad_up"
+                android:rotation="0"
+                android:src="@drawable/ic_chevron_up"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/enap_blue" />
+
+            <ImageButton
+                android:id="@+id/btnDpadLeft"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_remote_button"
+                android:contentDescription="@string/dpad_left"
+                android:src="@drawable/ic_chevron_up"
+                android:rotation="270"
+                app:layout_constraintBottom_toBottomOf="@id/btnDpadOk"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/btnDpadOk"
+                app:tint="@color/enap_blue" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDpadOk"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/ok"
+                android:textSize="14sp"
+                app:backgroundTint="@color/enap_blue"
+                app:cornerRadius="32dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/btnDpadUp" />
+
+            <ImageButton
+                android:id="@+id/btnDpadRight"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_remote_button"
+                android:contentDescription="@string/dpad_right"
+                android:src="@drawable/ic_chevron_up"
+                android:rotation="90"
+                app:layout_constraintBottom_toBottomOf="@id/btnDpadOk"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/btnDpadOk"
+                app:tint="@color/enap_blue" />
+
+            <ImageButton
+                android:id="@+id/btnDpadDown"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_remote_button"
+                android:contentDescription="@string/dpad_down"
+                android:rotation="180"
+                android:src="@drawable/ic_chevron_up"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/btnDpadOk"
+                app:tint="@color/enap_blue" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Quick actions -->
+        <LinearLayout
+            android:id="@+id/layoutQuickActions"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/layoutDpad">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnHome"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:text="@string/home"
+                app:cornerRadius="12dp"
+                app:strokeColor="@color/enap_blue" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTvBack"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="3dp"
+                android:layout_weight="1"
+                android:text="@string/back_btn"
+                app:cornerRadius="12dp"
+                app:strokeColor="@color/enap_blue" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMenu"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:text="@string/menu"
+                app:cornerRadius="12dp"
+                app:strokeColor="@color/enap_blue" />
+
+        </LinearLayout>
+
+        <!-- Number pad -->
+        <GridLayout
+            android:id="@+id/layoutNumpad"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:columnCount="3"
+            android:rowCount="4"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/layoutQuickActions">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNum1"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="1"
+                app:cornerRadius="12dp"
+                app:strokeColor="@color/enap_divider" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNum2"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="2"
+                app:cornerRadius="12dp"
+                app:strokeColor="@color/enap_divider" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNum3"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="3"
+                app:cornerRadius="12dp"
+                app:strokeColor="@color/enap_divider" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNum4"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="4"
+                app:cornerRadius="12dp"
+                app:strokeColor="@color/enap_divider" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNum5"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="5"
+                app:cornerRadius="12dp"
+                app:strokeColor="@color/enap_divider" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNum6"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="6"
+                app:cornerRadius="12dp"
+                app:strokeColor="@color/enap_divider" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNum7"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="7"
+                app:cornerRadius="12dp"
+                app:strokeColor="@color/enap_divider" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNum8"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="8"
+                app:cornerRadius="12dp"
+                app:strokeColor="@color/enap_divider" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNum9"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="9"
+                app:cornerRadius="12dp"
+                app:strokeColor="@color/enap_divider" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNum0"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="0"
+                app:cornerRadius="12dp"
+                app:strokeColor="@color/enap_divider" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNumBack"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="@string/back_btn"
+                app:cornerRadius="12dp"
+                app:strokeColor="@color/enap_divider" />
+
+        </GridLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>
