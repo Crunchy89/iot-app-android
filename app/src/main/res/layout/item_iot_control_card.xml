@@ -13,7 +13,7 @@
         android:id="@+id/tvControlLabel"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:textColor="@color/enap_text_secondary"
+        android:textColor="@color/demo_text_secondary"
         android:textSize="12sp"
         tools:text="Temperature" />
 
@@ -23,7 +23,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
         android:layout_marginBottom="10dp"
-        android:textColor="@color/enap_blue"
+        android:textColor="@color/demo_blue"
         android:textSize="22sp"
         android:textStyle="bold"
         tools:text="19°C" />

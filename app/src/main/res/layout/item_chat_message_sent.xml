@@ -21,7 +21,7 @@
             android:id="@+id/tvMessage"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:textColor="@color/enap_text_primary"
+            android:textColor="@color/demo_text_primary"
             android:textSize="15sp"
             tools:text="Hello, I need extra towels please." />
 

@@ -1,6 +1,5 @@
 package com.example.inet
 
-import android.content.Intent
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
@@ -28,12 +27,6 @@ class HotelServicesActivity : AppCompatActivity() {
         )
 
         findViewById<ImageButton>(R.id.btnBack).setOnClickListener { finish() }
-        findViewById<View>(R.id.cardChat).setOnClickListener {
-            startActivity(Intent(this, ChatActivity::class.java))
-        }
-        findViewById<View>(R.id.cardReport).setOnClickListener {
-            startActivity(Intent(this, ReportActivity::class.java))
-        }
 
         setupServiceList()
     }

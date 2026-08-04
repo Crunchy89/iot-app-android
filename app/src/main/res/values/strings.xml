@@ -3,7 +3,7 @@
 
     <!-- Splash & Login -->
     <string name="splash_tagline">Discover the best hotel experience</string>
-    <string name="copyright">© 2024 ENAP All Rights Reserved</string>
+    <string name="copyright">© 2024 demo. All Rights Reserved</string>
     <string name="welcome_back">Welcome Back</string>
     <string name="login_subtitle">Sign in to access your room controls</string>
     <string name="room_number">Room Number</string>
@@ -13,10 +13,10 @@
     <string name="demo_credentials">Demo — Room: %1$s · Code: %2$s</string>
     <string name="use_demo_credentials">Use demo credentials</string>
     <string name="demo_room_number">407</string>
-    <string name="demo_booking_code">ENAP407</string>
+    <string name="demo_booking_code">DEMO407</string>
     <string name="error_room_required">Room number is required</string>
     <string name="error_booking_required">Booking code is required</string>
-    <string name="login_success">Welcome to eNap!</string>
+    <string name="login_success">Welcome to demo!</string>
     <string name="greeting">Your stay</string>
 
     <!-- IoT Control -->
@@ -50,6 +50,11 @@
     <string name="order_now">Order Now</string>
     <string name="live_chat">Live Chat</string>
     <string name="live_chat_desc">Talk to front desk</string>
+    <string name="chat_open">Start Chat</string>
+    <string name="hotel_service_open">View Services</string>
+    <string name="notifications">Notifications</string>
+    <string name="notifications_empty">No new notifications</string>
+    <string name="report_alert_symbol">!</string>
     <string name="report_issue">Report Issue</string>
     <string name="report_issue_desc">Submit a complaint</string>
     <string name="chat_welcome_hotel">Hello! Front desk here. How can we help you today?</string>
@@ -100,7 +105,7 @@
     <string name="room">Room</string>
     <string name="floor">Floor</string>
     <string name="in_room_control">In Room Control</string>
-    <string name="share_room_key_message">eNap Room %1$s access key:\n%2$s</string>
+    <string name="share_room_key_message">demo Room %1$s access key:\n%2$s</string>
     <string name="back">Back</string>
 
     <!-- TV Remote -->

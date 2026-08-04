@@ -22,7 +22,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
-        android:textColor="@color/enap_text_secondary"
+        android:textColor="@color/demo_text_secondary"
         android:textSize="12sp"
         tools:text="Light 1" />
 

@@ -10,6 +10,7 @@
     <dimen name="qr_code_size">512dp</dimen>
     <dimen name="divider_height">1dp</dimen>
     <dimen name="screen_bottom_margin">56dp</dimen>
+    <dimen name="top_action_size">34dp</dimen>
     <dimen name="card_shadow_inset">8dp</dimen>
     <dimen name="tv_access_row_height">172dp</dimen>
     <dimen name="tv_access_tile_min_height">108dp</dimen>

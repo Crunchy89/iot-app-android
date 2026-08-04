@@ -23,7 +23,7 @@
             android:layout_width="72dp"
             android:layout_height="72dp"
             android:contentDescription="@string/app_name"
-            android:src="@drawable/ic_enap_logo"
+            android:src="@drawable/ic_demo_logo"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
@@ -34,7 +34,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
             android:text="@string/welcome_back"
-            android:textColor="@color/enap_text_on_dark"
+            android:textColor="@color/demo_text_on_dark"
             android:textSize="28sp"
             android:textStyle="bold"
             app:layout_constraintEnd_toEndOf="parent"
@@ -47,7 +47,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
             android:text="@string/login_subtitle"
-            android:textColor="@color/enap_blue_light"
+            android:textColor="@color/demo_blue_light"
             android:textSize="14sp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
@@ -81,9 +81,9 @@
                     android:background="@drawable/bg_iot_card"
                     android:gravity="center"
                     android:padding="10dp"
-                    android:textColor="@color/enap_text_secondary"
+                    android:textColor="@color/demo_text_secondary"
                     android:textSize="12sp"
-                    tools:text="Demo — Room: 407 · Code: ENAP407" />
+                    tools:text="Demo — Room: 407 · Code: DEMO407" />
 
                 <com.google.android.material.textfield.TextInputLayout
                     android:id="@+id/tilRoomNumber"
@@ -96,7 +96,7 @@
                     app:boxCornerRadiusTopEnd="12dp"
                     app:boxCornerRadiusTopStart="12dp"
                     app:startIconDrawable="@drawable/ic_room"
-                    app:startIconTint="@color/enap_blue">
+                    app:startIconTint="@color/demo_blue">
 
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/etRoomNumber"
@@ -121,7 +121,7 @@
                     app:boxCornerRadiusTopStart="12dp"
                     app:endIconMode="password_toggle"
                     app:startIconDrawable="@drawable/ic_key"
-                    app:startIconTint="@color/enap_blue">
+                    app:startIconTint="@color/demo_blue">
 
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/etBookingCode"
@@ -139,7 +139,7 @@
                     android:layout_marginTop="24dp"
                     android:text="@string/sign_in"
                     android:textSize="16sp"
-                    app:backgroundTint="@color/enap_blue"
+                    app:backgroundTint="@color/demo_blue"
                     app:cornerRadius="14dp"
                     app:icon="@drawable/ic_login"
                     app:iconGravity="textStart"
@@ -153,11 +153,11 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
                     android:text="@string/use_demo_credentials"
-                    android:textColor="@color/enap_blue"
+                    android:textColor="@color/demo_blue"
                     app:icon="@drawable/ic_key"
                     app:iconGravity="textStart"
                     app:iconPadding="8dp"
-                    app:iconTint="@color/enap_blue" />
+                    app:iconTint="@color/demo_blue" />
 
             </LinearLayout>
 
@@ -169,7 +169,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="20dp"
             android:text="@string/login_help"
-            android:textColor="@color/enap_blue_light"
+            android:textColor="@color/demo_blue_light"
             android:textSize="13sp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"

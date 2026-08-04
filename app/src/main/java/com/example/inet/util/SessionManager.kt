@@ -26,7 +26,7 @@ class SessionManager(context: Context) {
     }
 
     companion object {
-        private const val PREFS_NAME = "enap_session"
+        private const val PREFS_NAME = "demo_session"
         private const val KEY_LOGGED_IN = "logged_in"
         private const val KEY_ROOM = "room_number"
     }

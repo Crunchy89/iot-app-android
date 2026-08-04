@@ -37,7 +37,7 @@
                 android:id="@+id/tvServiceName"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:textColor="@color/enap_text_primary"
+                android:textColor="@color/demo_text_primary"
                 android:textSize="16sp"
                 android:textStyle="bold"
                 tools:text="Rent Vehicle" />
@@ -47,7 +47,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
-                android:textColor="@color/enap_text_secondary"
+                android:textColor="@color/demo_text_secondary"
                 android:textSize="12sp"
                 tools:text="Book a car or airport transfer" />
 
@@ -56,7 +56,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="6dp"
-                android:textColor="@color/enap_gold"
+                android:textColor="@color/demo_gold"
                 android:textSize="14sp"
                 android:textStyle="bold"
                 tools:text="From $25/hr" />
@@ -72,8 +72,8 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="12dp"
         android:text="@string/order_now"
-        android:textColor="@color/enap_blue"
-        app:backgroundTint="@color/enap_blue_light"
+        android:textColor="@color/demo_blue"
+        app:backgroundTint="@color/demo_blue_light"
         app:cornerRadius="10dp"
         app:strokeWidth="0dp" />
 

@@ -5,7 +5,7 @@
     android:id="@+id/root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/enap_surface"
+    android:background="@drawable/bg_app_surface"
     tools:context=".RoomAccessActivity">
 
     <androidx.constraintlayout.widget.ConstraintLayout
@@ -37,7 +37,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/key_room"
-            android:textColor="@color/enap_text_primary"
+            android:textColor="@color/demo_text_primary"
             android:textSize="18sp"
             android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="@id/btnBack"
@@ -52,7 +52,7 @@
             android:layout_marginTop="20dp"
             android:gravity="center"
             android:text="@string/qr_auto_refresh"
-            android:textColor="@color/enap_text_secondary"
+            android:textColor="@color/demo_text_secondary"
             android:textSize="14sp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
@@ -65,7 +65,7 @@
             android:layout_marginTop="16dp"
             android:contentDescription="@string/share"
             android:text="@string/share"
-            app:backgroundTint="@color/enap_blue"
+            app:backgroundTint="@color/demo_blue"
             app:cornerRadius="12dp"
             app:icon="@drawable/ic_share"
             app:iconGravity="textStart"
@@ -121,7 +121,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/room_type"
-                    android:textColor="@color/enap_text_secondary"
+                    android:textColor="@color/demo_text_secondary"
                     android:textSize="12sp" />
 
                 <TextView
@@ -129,7 +129,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:textColor="@color/enap_text_primary"
+                    android:textColor="@color/demo_text_primary"
                     android:textSize="16sp"
                     android:textStyle="bold"
                     tools:text="DLX" />
@@ -147,7 +147,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/bed_type"
-                    android:textColor="@color/enap_text_secondary"
+                    android:textColor="@color/demo_text_secondary"
                     android:textSize="12sp" />
 
                 <TextView
@@ -155,7 +155,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:textColor="@color/enap_text_primary"
+                    android:textColor="@color/demo_text_primary"
                     android:textSize="16sp"
                     android:textStyle="bold"
                     tools:text="DBL" />
@@ -173,7 +173,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/room"
-                    android:textColor="@color/enap_text_secondary"
+                    android:textColor="@color/demo_text_secondary"
                     android:textSize="12sp" />
 
                 <TextView
@@ -181,7 +181,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:textColor="@color/enap_text_primary"
+                    android:textColor="@color/demo_text_primary"
                     android:textSize="16sp"
                     android:textStyle="bold"
                     tools:text="408" />
@@ -199,7 +199,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/floor"
-                    android:textColor="@color/enap_text_secondary"
+                    android:textColor="@color/demo_text_secondary"
                     android:textSize="12sp" />
 
                 <TextView
@@ -207,7 +207,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:textColor="@color/enap_text_primary"
+                    android:textColor="@color/demo_text_primary"
                     android:textSize="16sp"
                     android:textStyle="bold"
                     tools:text="4" />
@@ -225,7 +225,7 @@
         android:layout_margin="20dp"
         android:text="@string/in_room_control"
         android:textSize="16sp"
-        app:backgroundTint="@color/enap_blue"
+        app:backgroundTint="@color/demo_blue"
         app:cornerRadius="12dp"
         app:icon="@drawable/ic_settings"
         app:iconGravity="textStart"

@@ -103,7 +103,7 @@
         android:id="@+id/inputBar"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:background="@color/enap_gray_bg"
+        android:background="@color/demo_gray_bg"
         android:gravity="center_vertical"
         android:orientation="horizontal"
         android:paddingHorizontal="8dp"
@@ -126,8 +126,8 @@
             android:minHeight="44dp"
             android:paddingHorizontal="16dp"
             android:paddingVertical="10dp"
-            android:textColor="@color/enap_text_primary"
-            android:textColorHint="@color/enap_text_muted"
+            android:textColor="@color/demo_text_primary"
+            android:textColorHint="@color/demo_text_muted"
             android:textSize="15sp" />
 
         <ImageButton

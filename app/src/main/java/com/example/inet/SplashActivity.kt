@@ -1,6 +1,5 @@
 package com.example.inet
 
-import android.animation.ObjectAnimator
 import android.content.Intent
 import android.os.Bundle
 import android.os.Handler
@@ -58,13 +57,6 @@ class SplashActivity : AppCompatActivity() {
             .setStartDelay(500)
             .setDuration(600)
             .start()
-
-        ObjectAnimator.ofFloat(findViewById(R.id.dotActive), View.ALPHA, 0.4f, 1f).apply {
-            duration = 800
-            repeatCount = ObjectAnimator.INFINITE
-            repeatMode = ObjectAnimator.REVERSE
-            start()
-        }
     }
 
     private fun navigateNext() {

@@ -32,7 +32,7 @@
             android:id="@+id/tvServiceName"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:textColor="@color/enap_text_primary"
+            android:textColor="@color/demo_text_primary"
             android:textSize="15sp"
             android:textStyle="bold"
             tools:text="Rent Vehicle" />
@@ -42,7 +42,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="2dp"
-            android:textColor="@color/enap_text_secondary"
+            android:textColor="@color/demo_text_secondary"
             android:textSize="12sp"
             tools:text="Book a car for your trip" />
 
@@ -53,6 +53,6 @@
         android:layout_height="20dp"
         android:contentDescription="@null"
         android:src="@drawable/ic_chevron_right"
-        app:tint="@color/enap_text_muted" />
+        app:tint="@color/demo_text_muted" />
 
 </LinearLayout>

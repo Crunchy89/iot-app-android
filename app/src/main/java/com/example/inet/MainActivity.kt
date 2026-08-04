@@ -6,6 +6,7 @@ import android.view.View
 import android.widget.ImageButton
 import android.widget.ImageView
 import android.widget.TextView
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import com.example.inet.util.SessionManager
@@ -47,7 +48,8 @@ class MainActivity : AppCompatActivity() {
             animate().alpha(1f).translationY(0f).setDuration(500).start()
         }
         listOf(
-            R.id.cardServices,
+            R.id.layoutTopActions,
+            R.id.layoutGuestSupport,
             R.id.cardAc,
             R.id.cardLights,
             R.id.layoutTvAccess,
@@ -63,7 +65,16 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun setupNavigation() {
-        findViewById<View>(R.id.cardServices).setOnClickListener {
+        findViewById<View>(R.id.btnNotification).setOnClickListener {
+            Toast.makeText(this, R.string.notifications_empty, Toast.LENGTH_SHORT).show()
+        }
+        findViewById<View>(R.id.btnReport).setOnClickListener {
+            startActivity(Intent(this, ReportActivity::class.java))
+        }
+        findViewById<View>(R.id.btnChat).setOnClickListener {
+            startActivity(Intent(this, ChatActivity::class.java))
+        }
+        findViewById<View>(R.id.btnHotelServices).setOnClickListener {
             startActivity(Intent(this, HotelServicesActivity::class.java))
         }
         findViewById<View>(R.id.tvRemoteControl).setOnClickListener {

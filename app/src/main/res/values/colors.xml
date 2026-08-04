@@ -3,32 +3,34 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <!-- eNap brand palette -->
-    <color name="enap_blue">#1A56DB</color>
-    <color name="enap_blue_dark">#1E429F</color>
-    <color name="enap_blue_deep">#0F2A6B</color>
-    <color name="enap_blue_light">#E1EFFE</color>
-    <color name="enap_yellow">#FACA15</color>
-    <color name="enap_yellow_dark">#C27803</color>
-    <color name="enap_yellow_light">#FDF6B2</color>
-    <color name="enap_gold">#D97706</color>
-    <color name="enap_gray_bg">#F3F4F6</color>
-    <color name="enap_gray_card">#E5E7EB</color>
-    <color name="enap_surface">#FAFBFC</color>
-    <color name="enap_text_primary">#111928</color>
-    <color name="enap_text_secondary">#6B7280</color>
-    <color name="enap_text_muted">#9CA3AF</color>
-    <color name="enap_text_on_dark">#F9FAFB</color>
-    <color name="enap_divider">#E5E7EB</color>
-    <color name="enap_overlay">#1A1A56DB</color>
+    <!-- demo brand palette -->
+    <color name="demo_blue">#1A56DB</color>
+    <color name="demo_blue_dark">#1E429F</color>
+    <color name="demo_blue_deep">#0F2A6B</color>
+    <color name="demo_blue_light">#E1EFFE</color>
+    <color name="demo_tile_start">#F0F5FF</color>
+    <color name="demo_yellow">#FACA15</color>
+    <color name="demo_yellow_dark">#C27803</color>
+    <color name="demo_yellow_light">#FDF6B2</color>
+    <color name="demo_gold">#D97706</color>
+    <color name="demo_gray_bg">#F3F4F6</color>
+    <color name="demo_gray_card">#E5E7EB</color>
+    <color name="demo_surface">#FAFBFC</color>
+    <color name="demo_surface_variant">#EFF6FF</color>
+    <color name="demo_text_primary">#111928</color>
+    <color name="demo_text_secondary">#6B7280</color>
+    <color name="demo_text_muted">#9CA3AF</color>
+    <color name="demo_text_on_dark">#F9FAFB</color>
+    <color name="demo_divider">#E5E7EB</color>
+    <color name="demo_overlay">#1A1A56DB</color>
 
-    <!-- WhatsApp-style chat -->
-    <color name="chat_toolbar">#075E54</color>
-    <color name="chat_toolbar_dark">#054C44</color>
-    <color name="chat_background">#ECE5DD</color>
-    <color name="chat_bubble_sent">#DCF8C6</color>
+    <!-- Chat -->
+    <color name="chat_toolbar">#1E429F</color>
+    <color name="chat_toolbar_dark">#0F2A6B</color>
+    <color name="chat_background">#F3F4F6</color>
+    <color name="chat_bubble_sent">#E1EFFE</color>
     <color name="chat_bubble_received">#FFFFFF</color>
-    <color name="chat_send_button">#128C7E</color>
-    <color name="chat_time">#667781</color>
-    <color name="chat_online">#B2DFDB</color>
+    <color name="chat_send_button">#1A56DB</color>
+    <color name="chat_time">#6B7280</color>
+    <color name="chat_online">#E1EFFE</color>
 </resources>

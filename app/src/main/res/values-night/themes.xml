@@ -1,7 +1,13 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
     <style name="Base.Theme.Inet" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        <item name="colorPrimary">@color/demo_blue</item>
+        <item name="colorPrimaryDark">@color/demo_blue_dark</item>
+        <item name="colorSecondary">@color/demo_yellow</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSurface">#1E293B</item>
+        <item name="android:colorBackground">#0F172A</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
     </style>
 </resources>

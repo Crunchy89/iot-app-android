@@ -13,12 +13,12 @@ object WindowInsetsHelper {
         val screenPadding = scrollView.resources.getDimensionPixelSize(R.dimen.iot_screen_padding)
 
         ViewCompat.setOnApplyWindowInsetsListener(scrollView) { v, insets ->
-            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-            v.updatePadding(bottom = systemBars.bottom)
+            val statusBars = insets.getInsets(WindowInsetsCompat.Type.statusBars())
+            v.updatePadding(bottom = 0)
             contentRoot.updatePadding(
-                top = systemBars.top + headerInset,
-                left = systemBars.left + screenPadding,
-                right = systemBars.right + screenPadding,
+                top = statusBars.top + headerInset,
+                left = statusBars.left + screenPadding,
+                right = statusBars.right + screenPadding,
             )
             insets
         }
@@ -30,12 +30,12 @@ object WindowInsetsHelper {
         val screenPadding = root.resources.getDimensionPixelSize(R.dimen.iot_screen_padding)
 
         ViewCompat.setOnApplyWindowInsetsListener(root) { v, insets ->
-            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-            v.updatePadding(bottom = systemBars.bottom)
+            val statusBars = insets.getInsets(WindowInsetsCompat.Type.statusBars())
+            v.updatePadding(bottom = 0)
             contentRoot.updatePadding(
-                top = systemBars.top + headerInset,
-                left = systemBars.left + screenPadding,
-                right = systemBars.right + screenPadding,
+                top = statusBars.top + headerInset,
+                left = statusBars.left + screenPadding,
+                right = statusBars.right + screenPadding,
             )
             insets
         }
@@ -44,9 +44,9 @@ object WindowInsetsHelper {
 
     fun applyChatInsets(root: View, toolbar: View, inputBar: View) {
         ViewCompat.setOnApplyWindowInsetsListener(root) { _, insets ->
-            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-            toolbar.updatePadding(top = systemBars.top)
-            inputBar.updatePadding(bottom = systemBars.bottom)
+            val statusBars = insets.getInsets(WindowInsetsCompat.Type.statusBars())
+            toolbar.updatePadding(top = statusBars.top)
+            inputBar.updatePadding(bottom = 0)
             insets
         }
         ViewCompat.requestApplyInsets(root)

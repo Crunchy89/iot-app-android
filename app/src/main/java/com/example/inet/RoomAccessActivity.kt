@@ -47,7 +47,7 @@ class RoomAccessActivity : AppCompatActivity() {
     private fun generateQrCode() {
         val room = findViewById<TextView>(R.id.tvRoom).text
         currentToken = UUID.randomUUID().toString()
-        val payload = "ENAP-ROOM-$room-$currentToken"
+        val payload = "DEMO-ROOM-$room-$currentToken"
         val size = resources.getDimensionPixelSize(R.dimen.qr_code_size)
         ivQrCode.setImageBitmap(QrCodeGenerator.generate(payload, size))
         scheduleRefresh()
